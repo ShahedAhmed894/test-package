@@ -1,0 +1,16 @@
+name: example_app
+description: A new Flutter project.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  my_package:
+    path: ../my_package
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
